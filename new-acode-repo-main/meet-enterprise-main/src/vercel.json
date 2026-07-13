@@ -1,0 +1,5 @@
+{
+  "buildCommand": "cd src/frontend && npm install -g pnpm && pnpm install && pnpm build",
+  "outputDirectory": "src/frontend/dist",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
